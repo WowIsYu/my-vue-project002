@@ -14,8 +14,9 @@ import TheWelcome from './components/TheWelcome.vue'
 
   <main>
     <!-- <TheWelcome /> -->
-     Hello Inital 001
-     hello Second modify
+     Hello Inital 001 <br/>
+     hello Second modify <br/>
+     解决了一个SB提出的问题- #1 <br />
   </main>
 </template>
 
