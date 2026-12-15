@@ -17,6 +17,7 @@ import TheWelcome from './components/TheWelcome.vue'
      Hello Inital 001 <br/>
      hello Second modify <br/>
      解决了一个SB提出的问题- #1 <br />
+     解决commit 想要关联问题要添加 #1 , 这个东西左右两边需要添加空格，不然不会生效 <br/>
   </main>
 </template>
 
