@@ -1,0 +1,11 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: my-vue-project002:latest
+    container_name: my-vue-project002
+    ports:
+      # 宿主机端口:容器内 nginx 端口，改左边即可换访问端口
+      - "8080:80"
+    restart: unless-stopped
