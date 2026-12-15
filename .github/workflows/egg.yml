@@ -1,7 +1,7 @@
 name: 打包Vue项目
 on: push
 
-peprmissions:
+permissions:
   contents: write
 
 jobs:
