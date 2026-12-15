@@ -18,7 +18,8 @@ import TheWelcome from './components/TheWelcome.vue'
      hello Second modify <br/>
      解决了一个提出的问题- #1 <br />
      解决commit 想要关联问题要添加 #1 , 这个东西左右两边需要添加空格，不然不会生效 <br/>
-     尝试使用PR来关联问题，并解决问题
+     尝试使用PR来关联问题，并解决问题 <br/>
+     bocchi在ubuntu中解决了一个问题，需要motang进行pr一下 <br/>
   </main>
 </template>
 
