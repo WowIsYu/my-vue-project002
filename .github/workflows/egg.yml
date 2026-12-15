@@ -9,6 +9,14 @@ jobs:
     - name: 读取仓库内容
       uses: actions/checkout@v4
 
+    - name: 检查 Secrets 是否传入
+      run: |
+        echo "username_len=${#DOCKER_HUB_USERNAME}"
+        echo "token_len=${#DOCKER_HUB_TOKEN}"
+      env:
+        DOCKER_HUB_USERNAME: ${{ secrets.DOCKER_HUB_USERNAME }}
+        DOCKER_HUB_TOKEN: ${{ secrets.DOCKER_HUB_TOKEN }}
+
     - name: 登录DockerHub
       uses: docker/login-action@v3
       with:
